@@ -1,0 +1,600 @@
+{
+  "volume": {
+    "number": 45,
+    "repo": "engineering-mysteries-archive-45",
+    "tag": "archive-v1",
+    "zip": "Engineering-Mysteries-Archive-45.zip",
+    "zip_url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-Archive-45.zip",
+    "zip_sha256": "9011819af15cd4dee512ada78ae550039d52cefc3dd8042cdcafed9ac42857fd",
+    "zip_bytes": 297052059,
+    "source_bytes": 297011870,
+    "release_bytes": 588930988,
+    "files": 46,
+    "episodes": [
+      493,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      500
+    ]
+  },
+  "episodes": [
+    {
+      "number": 493,
+      "title": "How Old Plasterboard Can Become New Plasterboard",
+      "description": "Primary industry recycling case study; actual clean drywall cuttings, actual recycling company collection vehicle (small archival photo) and actual general board manufacture/application. No hazardous waste handling advice or claim all damaged material is recyclable.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 40784414,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-493-Captions.srt",
+          "role": "captions",
+          "size": 3015,
+          "sha256": "c7a6d02afab89a9731f4263451d478a4c941e74b78d9925f08b3d249f48d66e9",
+          "episode": 493,
+          "zip_path": "493/Engineering-Mysteries-493-Captions.srt",
+          "url": "media/493/Engineering-Mysteries-493-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-493-Credits.txt",
+          "role": "credits",
+          "size": 2331,
+          "sha256": "a737e2490177f695f0b999259e57f6dfc2eb487c7a36a548b1f09abe35692c5e",
+          "episode": 493,
+          "zip_path": "493/Engineering-Mysteries-493-Credits.txt",
+          "url": "media/493/Engineering-Mysteries-493-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-493-How-Old-Plasterboard-Can-Become-New-Plasterboard.mp4",
+          "role": "video",
+          "size": 39986728,
+          "sha256": "1650a8b0beb9bec4d0a8846a9bc5e9a2dbb3c3f039a4fba2935f1f6b56a3e5ce",
+          "episode": 493,
+          "zip_path": "493/Engineering-Mysteries-493-How-Old-Plasterboard-Can-Become-New-Plasterboard.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-493-How-Old-Plasterboard-Can-Become-New-Plasterboard.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-493-Narration.txt",
+          "role": "narration",
+          "size": 1814,
+          "sha256": "9595ea192943b64bbf7a8544765965e6e19544ab9fed020efc70e2f9a4da485c",
+          "episode": 493,
+          "zip_path": "493/Engineering-Mysteries-493-Narration.txt",
+          "url": "media/493/Engineering-Mysteries-493-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-493-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 788162,
+          "sha256": "24a7b2434e642d11288a8be41f6059e468d41ee66179a779cb971c4b18974e69",
+          "episode": 493,
+          "zip_path": "493/Engineering-Mysteries-493-Thumbnail.jpg",
+          "url": "media/493/Engineering-Mysteries-493-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-493-YouTube.txt",
+          "role": "youtube",
+          "size": 2364,
+          "sha256": "f5c450a73674e30e6f8a1b88225edc0a68c954ba01bf23199f48d216bcf0ea04",
+          "episode": 493,
+          "zip_path": "493/Engineering-Mysteries-493-YouTube.txt",
+          "url": "media/493/Engineering-Mysteries-493-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-493-How-Old-Plasterboard-Can-Become-New-Plasterboard.mp4",
+      "sha256": "1650a8b0beb9bec4d0a8846a9bc5e9a2dbb3c3f039a4fba2935f1f6b56a3e5ce",
+      "bytes": 39986728,
+      "thumbnail": "media/493/Engineering-Mysteries-493-Thumbnail.jpg"
+    },
+    {
+      "number": 494,
+      "title": "Why Double-Stack Container Trains Use Low Well Cars",
+      "description": "Actual North American well cars and container train footage, primary FRA/TTX documentation. Conceptual clearance and intermodal logistics, no operating dimensions, procedures, access or security details.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 61510942,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-494-Captions.srt",
+          "role": "captions",
+          "size": 2863,
+          "sha256": "7ece63ade960ce91dd87aa0cbea6b7f57855e4690fc5742c28b670ee48769c21",
+          "episode": 494,
+          "zip_path": "494/Engineering-Mysteries-494-Captions.srt",
+          "url": "media/494/Engineering-Mysteries-494-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-494-Credits.txt",
+          "role": "credits",
+          "size": 2542,
+          "sha256": "a7bd7bc33ff7a423aa99b42c2d37bad93695deb3e3b021c79a4bebc779d88dad",
+          "episode": 494,
+          "zip_path": "494/Engineering-Mysteries-494-Credits.txt",
+          "url": "media/494/Engineering-Mysteries-494-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-494-Narration.txt",
+          "role": "narration",
+          "size": 1628,
+          "sha256": "e86a1e5ddcf4a68d50118a74780d440c850abdeeaf4875ff0e50db6414ad2e6c",
+          "episode": 494,
+          "zip_path": "494/Engineering-Mysteries-494-Narration.txt",
+          "url": "media/494/Engineering-Mysteries-494-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-494-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 990247,
+          "sha256": "12f79e87c6ce6946f8706570ed6f9206808a19b7f3aaf634d2df24775484de07",
+          "episode": 494,
+          "zip_path": "494/Engineering-Mysteries-494-Thumbnail.jpg",
+          "url": "media/494/Engineering-Mysteries-494-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-494-Why-Double-Stack-Container-Trains-Use-Low-Well-Cars.mp4",
+          "role": "video",
+          "size": 60511150,
+          "sha256": "f8defb3bb9a6345ce4ea99ffaba8d6201546d21547793234348433d288c2fd10",
+          "episode": 494,
+          "zip_path": "494/Engineering-Mysteries-494-Why-Double-Stack-Container-Trains-Use-Low-Well-Cars.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-494-Why-Double-Stack-Container-Trains-Use-Low-Well-Cars.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-494-YouTube.txt",
+          "role": "youtube",
+          "size": 2512,
+          "sha256": "28f8e2d4f059e0c3deedeb52e4ec6ef8216eabc905b01ced89908bcea0ee0965",
+          "episode": 494,
+          "zip_path": "494/Engineering-Mysteries-494-YouTube.txt",
+          "url": "media/494/Engineering-Mysteries-494-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-494-Why-Double-Stack-Container-Trains-Use-Low-Well-Cars.mp4",
+      "sha256": "f8defb3bb9a6345ce4ea99ffaba8d6201546d21547793234348433d288c2fd10",
+      "bytes": 60511150,
+      "thumbnail": "media/494/Engineering-Mysteries-494-Thumbnail.jpg"
+    },
+    {
+      "number": 495,
+      "title": "Brazil: How the Rio–Niterói Bridge Lifted a 3,400-Tonne Span",
+      "description": "Brazil: How the Rio–Niterói Bridge Lifted a 3,400-Tonne Span — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 13870527,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-495-Brazil-Rio-Niteroi-Bridge-Giant-Lift.mp4",
+          "role": "video",
+          "size": 13469204,
+          "sha256": "630b99f13da2a2052755e512583d1135cdf8b3bc415fb8fd3081a820e6cca723",
+          "episode": 495,
+          "zip_path": "495/Engineering-Mysteries-495-Brazil-Rio-Niteroi-Bridge-Giant-Lift.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-495-Brazil-Rio-Niteroi-Bridge-Giant-Lift.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-495-Captions.srt",
+          "role": "captions",
+          "size": 2844,
+          "sha256": "c1337df97c23c13ca738be90faf2ad217675d5874b9283db4a719abd36c3f858",
+          "episode": 495,
+          "zip_path": "495/Engineering-Mysteries-495-Captions.srt",
+          "url": "media/495/Engineering-Mysteries-495-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-495-Credits.txt",
+          "role": "credits",
+          "size": 3015,
+          "sha256": "657049c50cdf93e2fecfe9bb7ba5a4c072d87e05ea8845e142385956f35fbfba",
+          "episode": 495,
+          "zip_path": "495/Engineering-Mysteries-495-Credits.txt",
+          "url": "media/495/Engineering-Mysteries-495-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-495-Narration.txt",
+          "role": "narration",
+          "size": 1745,
+          "sha256": "6e2c4b707183331e0377774baa5417df51e4add5c369151683a3e4ed43687de2",
+          "episode": 495,
+          "zip_path": "495/Engineering-Mysteries-495-Narration.txt",
+          "url": "media/495/Engineering-Mysteries-495-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-495-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 390827,
+          "sha256": "18c0eafb0eca3cd7e24d3125632ea793f9abe6cfcdefb35bea2f92b566504eb0",
+          "episode": 495,
+          "zip_path": "495/Engineering-Mysteries-495-Thumbnail.jpg",
+          "url": "media/495/Engineering-Mysteries-495-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-495-YouTube.txt",
+          "role": "youtube",
+          "size": 2892,
+          "sha256": "5170dedfcfd0e2efc1c081202eae142c1a3984436c6aa7c9c52f5dd06eb8d26f",
+          "episode": 495,
+          "zip_path": "495/Engineering-Mysteries-495-YouTube.txt",
+          "url": "media/495/Engineering-Mysteries-495-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-495-Brazil-Rio-Niteroi-Bridge-Giant-Lift.mp4",
+      "sha256": "630b99f13da2a2052755e512583d1135cdf8b3bc415fb8fd3081a820e6cca723",
+      "bytes": 13469204,
+      "thumbnail": "media/495/Engineering-Mysteries-495-Thumbnail.jpg"
+    },
+    {
+      "number": 496,
+      "title": "Why Shopping Carts Slide Into Each Other So Easily",
+      "description": "Why Shopping Carts Slide Into Each Other So Easily — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Why It's Designed That Way",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 43233802,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-496-Captions.srt",
+          "role": "captions",
+          "size": 2533,
+          "sha256": "55526e6e611118b60cb650d786c39e3dc887d3e64b3b2429872fb752009521ac",
+          "episode": 496,
+          "zip_path": "496/Engineering-Mysteries-496-Captions.srt",
+          "url": "media/496/Engineering-Mysteries-496-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-496-Credits.txt",
+          "role": "credits",
+          "size": 2708,
+          "sha256": "c188c2f228786f7da09fe6b88e5df3d1d3129c64eea75540f1f05976e07d9bf2",
+          "episode": 496,
+          "zip_path": "496/Engineering-Mysteries-496-Credits.txt",
+          "url": "media/496/Engineering-Mysteries-496-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-496-Narration.txt",
+          "role": "narration",
+          "size": 1570,
+          "sha256": "75878e094763eedb26381d22b4d7c140bd358d1ee9ec183577591c7c98fd3436",
+          "episode": 496,
+          "zip_path": "496/Engineering-Mysteries-496-Narration.txt",
+          "url": "media/496/Engineering-Mysteries-496-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-496-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 702360,
+          "sha256": "e1ace1db962b191e307fead0a2297318e8abece58b62ddc7017d9cba167d78d3",
+          "episode": 496,
+          "zip_path": "496/Engineering-Mysteries-496-Thumbnail.jpg",
+          "url": "media/496/Engineering-Mysteries-496-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-496-Why-Shopping-Carts-Nest.mp4",
+          "role": "video",
+          "size": 42522162,
+          "sha256": "a4388b2bfa56f4a75b768a0b9610f34d41a6b5468a377ba2b430c0234de282c5",
+          "episode": 496,
+          "zip_path": "496/Engineering-Mysteries-496-Why-Shopping-Carts-Nest.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-496-Why-Shopping-Carts-Nest.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-496-YouTube.txt",
+          "role": "youtube",
+          "size": 2469,
+          "sha256": "95861067ce740df642a53bf631685ccc64bda944b4f782cbe1fa8b9795044664",
+          "episode": 496,
+          "zip_path": "496/Engineering-Mysteries-496-YouTube.txt",
+          "url": "media/496/Engineering-Mysteries-496-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-496-Why-Shopping-Carts-Nest.mp4",
+      "sha256": "a4388b2bfa56f4a75b768a0b9610f34d41a6b5468a377ba2b430c0234de282c5",
+      "bytes": 42522162,
+      "thumbnail": "media/496/Engineering-Mysteries-496-Thumbnail.jpg"
+    },
+    {
+      "number": 497,
+      "title": "How Tiny Plastic Gears Are Molded With Precise Teeth",
+      "description": "How Tiny Plastic Gears Are Molded With Precise Teeth — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "How It's Made",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 12986795,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-497-Captions.srt",
+          "role": "captions",
+          "size": 2772,
+          "sha256": "5e186dee5d99d80c03d1c5be7454a824acc0b96805959bf51e47d7983b177ad2",
+          "episode": 497,
+          "zip_path": "497/Engineering-Mysteries-497-Captions.srt",
+          "url": "media/497/Engineering-Mysteries-497-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-497-Credits.txt",
+          "role": "credits",
+          "size": 2123,
+          "sha256": "4ec33b5d56f857549e135e0ed446b74bfce5c7198ab7517021217ef8eebf2dad",
+          "episode": 497,
+          "zip_path": "497/Engineering-Mysteries-497-Credits.txt",
+          "url": "media/497/Engineering-Mysteries-497-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-497-How-Tiny-Plastic-Gears-Are-Molded.mp4",
+          "role": "video",
+          "size": 12634314,
+          "sha256": "6a6692a609f770de0ea68bd20b8ac0f44e179484adffc6459f461223b521b1a2",
+          "episode": 497,
+          "zip_path": "497/Engineering-Mysteries-497-How-Tiny-Plastic-Gears-Are-Molded.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-497-How-Tiny-Plastic-Gears-Are-Molded.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-497-Narration.txt",
+          "role": "narration",
+          "size": 1741,
+          "sha256": "8c24f5b4337eb0b85b2c746ad8c62218d866479ca8504051968d9e46435bcf16",
+          "episode": 497,
+          "zip_path": "497/Engineering-Mysteries-497-Narration.txt",
+          "url": "media/497/Engineering-Mysteries-497-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-497-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 343857,
+          "sha256": "c7ebb2690b5bdd310ba9d51b24c7fac89dfaaf8c14c4bf7b255efa4edb423bc0",
+          "episode": 497,
+          "zip_path": "497/Engineering-Mysteries-497-Thumbnail.jpg",
+          "url": "media/497/Engineering-Mysteries-497-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-497-YouTube.txt",
+          "role": "youtube",
+          "size": 1988,
+          "sha256": "282b172bd89f005e1efef9e283d879af96476dfee7b9b0a9b4d3c2ff92d1d3e0",
+          "episode": 497,
+          "zip_path": "497/Engineering-Mysteries-497-YouTube.txt",
+          "url": "media/497/Engineering-Mysteries-497-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-497-How-Tiny-Plastic-Gears-Are-Molded.mp4",
+      "sha256": "6a6692a609f770de0ea68bd20b8ac0f44e179484adffc6459f461223b521b1a2",
+      "bytes": 12634314,
+      "thumbnail": "media/497/Engineering-Mysteries-497-Thumbnail.jpg"
+    },
+    {
+      "number": 498,
+      "title": "How Iron-Rich Earth Becomes Red and Yellow Paint Pigments",
+      "description": "How Iron-Rich Earth Becomes Red and Yellow Paint Pigments — an engineering story with credited authentic imagery, real footage when cleared, and original labeled explanations.",
+      "category": "Where It Comes From",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 19374916,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-498-Captions.srt",
+          "role": "captions",
+          "size": 2822,
+          "sha256": "f560af28f3b7abb0b9b1c7f53ee6bbee11be747bab2ed2e31e6922d8f619f91f",
+          "episode": 498,
+          "zip_path": "498/Engineering-Mysteries-498-Captions.srt",
+          "url": "media/498/Engineering-Mysteries-498-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-498-Credits.txt",
+          "role": "credits",
+          "size": 3492,
+          "sha256": "6a17282ba8b4c5b35401194e63a28e14a088f1467c44f33c868414518e17bf98",
+          "episode": 498,
+          "zip_path": "498/Engineering-Mysteries-498-Credits.txt",
+          "url": "media/498/Engineering-Mysteries-498-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-498-How-Earth-Becomes-Ochre-Paint.mp4",
+          "role": "video",
+          "size": 18692800,
+          "sha256": "1c551198f07a70ff31a78c2cc4a68a521eb91fe7d44b491abbef709252757181",
+          "episode": 498,
+          "zip_path": "498/Engineering-Mysteries-498-How-Earth-Becomes-Ochre-Paint.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-498-How-Earth-Becomes-Ochre-Paint.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-498-Narration.txt",
+          "role": "narration",
+          "size": 1723,
+          "sha256": "68d2565181df3ae47a311ec4e800cd4881e9783e9171bd44a9d9eaf68f4c1c23",
+          "episode": 498,
+          "zip_path": "498/Engineering-Mysteries-498-Narration.txt",
+          "url": "media/498/Engineering-Mysteries-498-Narration.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-498-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 670717,
+          "sha256": "5fb60c489c93cbc916ea2992ebc1084a0cf4f7d51e3f796e7d99fcbf5dc26524",
+          "episode": 498,
+          "zip_path": "498/Engineering-Mysteries-498-Thumbnail.jpg",
+          "url": "media/498/Engineering-Mysteries-498-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-498-YouTube.txt",
+          "role": "youtube",
+          "size": 3362,
+          "sha256": "ec8325a18a6cec31772b242c1320555b1f4ee41a8a3ed12f2d4d654b9fe98f74",
+          "episode": 498,
+          "zip_path": "498/Engineering-Mysteries-498-YouTube.txt",
+          "url": "media/498/Engineering-Mysteries-498-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-498-How-Earth-Becomes-Ochre-Paint.mp4",
+      "sha256": "1c551198f07a70ff31a78c2cc4a68a521eb91fe7d44b491abbef709252757181",
+      "bytes": 18692800,
+      "thumbnail": "media/498/Engineering-Mysteries-498-Thumbnail.jpg"
+    },
+    {
+      "number": 499,
+      "title": "How a Bus Doorway Transforms Into a Wheelchair Lift",
+      "description": "Authentic sequence of a historic high-floor TriMet transit bus lift deployment, normal accessibility design, and actual low-floor ramp comparison.",
+      "category": "Transport",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 57200347,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-499-Captions.srt",
+          "role": "captions",
+          "size": 2604,
+          "sha256": "6ed2d84aea23e7f0d83e9947c1f33d8c11275d9503cae84c2e87b109d8756780",
+          "episode": 499,
+          "zip_path": "499/Engineering-Mysteries-499-Captions.srt",
+          "url": "media/499/Engineering-Mysteries-499-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-499-Credits.txt",
+          "role": "credits",
+          "size": 3656,
+          "sha256": "bbec95dc5815b166cd84acb86dd8a6d1b77403c975d88eacb267b97c78ebe765",
+          "episode": 499,
+          "zip_path": "499/Engineering-Mysteries-499-Credits.txt",
+          "url": "media/499/Engineering-Mysteries-499-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-499-How-Bus-Steps-Transform-Into-A-Wheelchair-Lift.mp4",
+          "role": "video",
+          "size": 56719923,
+          "sha256": "621d53127ea6d5f600925fe7ed7419bba7a5b07c79fb745cbba8e7538b65824c",
+          "episode": 499,
+          "zip_path": "499/Engineering-Mysteries-499-How-Bus-Steps-Transform-Into-A-Wheelchair-Lift.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-499-How-Bus-Steps-Transform-Into-A-Wheelchair-Lift.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-499-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 470213,
+          "sha256": "1be698ee8997e9782c5d11d41044c4551d7ac4d5729f0040f831db345d8a8e10",
+          "episode": 499,
+          "zip_path": "499/Engineering-Mysteries-499-Thumbnail.jpg",
+          "url": "media/499/Engineering-Mysteries-499-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-499-YouTube.txt",
+          "role": "youtube",
+          "size": 3951,
+          "sha256": "2faa348bac9e53a4186f9e1ef70eee683c5c60296f07bad1776878a03083b0c2",
+          "episode": 499,
+          "zip_path": "499/Engineering-Mysteries-499-YouTube.txt",
+          "url": "media/499/Engineering-Mysteries-499-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-499-How-Bus-Steps-Transform-Into-A-Wheelchair-Lift.mp4",
+      "sha256": "621d53127ea6d5f600925fe7ed7419bba7a5b07c79fb745cbba8e7538b65824c",
+      "bytes": 56719923,
+      "thumbnail": "media/499/Engineering-Mysteries-499-Thumbnail.jpg"
+    },
+    {
+      "number": 500,
+      "title": "South Africa: The Temporary Engineering Behind Bloukrans Bridge",
+      "description": "Actual completed Bloukrans Bridge photos from several viewpoints and original conceptual reconstructions, explaining the specific suspended arch erection and temporary works. No archival construction footage claimed.",
+      "category": "Impossible Structures",
+      "duration": 105,
+      "width": 1080,
+      "height": 1920,
+      "fps": 60,
+      "narration": true,
+      "audio_codec": "aac",
+      "size": 48050127,
+      "archive": "engineering-mysteries-archive-45",
+      "assets": [
+        {
+          "name": "Engineering-Mysteries-500-Captions.srt",
+          "role": "captions",
+          "size": 2634,
+          "sha256": "05c6ec971e3d3069b68c00a0e0cd35ecf3de12876ef252544159f1f4b29e84b2",
+          "episode": 500,
+          "zip_path": "500/Engineering-Mysteries-500-Captions.srt",
+          "url": "media/500/Engineering-Mysteries-500-Captions.srt"
+        },
+        {
+          "name": "Engineering-Mysteries-500-Credits.txt",
+          "role": "credits",
+          "size": 2059,
+          "sha256": "ab4205d63ef29393ad3570c40a2b8c37311067e24229b116375952fca0fcb4fe",
+          "episode": 500,
+          "zip_path": "500/Engineering-Mysteries-500-Credits.txt",
+          "url": "media/500/Engineering-Mysteries-500-Credits.txt"
+        },
+        {
+          "name": "Engineering-Mysteries-500-South-Africa-Bloukrans-Bridge-Temporary-Engineering.mp4",
+          "role": "video",
+          "size": 47342648,
+          "sha256": "110812f255160c408572228cc4dac93537d0039aa696d1f13b53b26ba3ec3e99",
+          "episode": 500,
+          "zip_path": "500/Engineering-Mysteries-500-South-Africa-Bloukrans-Bridge-Temporary-Engineering.mp4",
+          "url": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-500-South-Africa-Bloukrans-Bridge-Temporary-Engineering.mp4"
+        },
+        {
+          "name": "Engineering-Mysteries-500-Thumbnail.jpg",
+          "role": "thumbnail",
+          "size": 700350,
+          "sha256": "43342956dbd5d238e0e48794b9cef8f77fcea20d0b6dd8687599cf2c4ae50f44",
+          "episode": 500,
+          "zip_path": "500/Engineering-Mysteries-500-Thumbnail.jpg",
+          "url": "media/500/Engineering-Mysteries-500-Thumbnail.jpg"
+        },
+        {
+          "name": "Engineering-Mysteries-500-YouTube.txt",
+          "role": "youtube",
+          "size": 2436,
+          "sha256": "92fcbd8e3e7e0f32a100471dbdcd227c5b3d4136dd0900ba9cfd6899cf770a26",
+          "episode": 500,
+          "zip_path": "500/Engineering-Mysteries-500-YouTube.txt",
+          "url": "media/500/Engineering-Mysteries-500-YouTube.txt"
+        }
+      ],
+      "video": "https://github.com/JuMatovu/engineering-mysteries-archive-45/releases/download/archive-v1/Engineering-Mysteries-500-South-Africa-Bloukrans-Bridge-Temporary-Engineering.mp4",
+      "sha256": "110812f255160c408572228cc4dac93537d0039aa696d1f13b53b26ba3ec3e99",
+      "bytes": 47342648,
+      "thumbnail": "media/500/Engineering-Mysteries-500-Thumbnail.jpg"
+    }
+  ]
+}
